@@ -1,8 +1,8 @@
 ---
 title: "First Team Call Followup"
 date: 2026-10-12
-submission_id: 20261012_143801_First_Team_Call_Followup
-published_at: 2026-10-12T20:01:04.032090
+submission_id: 20261219_143801_First_Team_Call_Followup
+published_at: 2026-12-20T06:20:52.844239
 ---
 
 English:

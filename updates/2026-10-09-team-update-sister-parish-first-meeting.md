@@ -1,8 +1,8 @@
 ---
 title: "Team Update - Sister Parish First Meeting"
-date: 2026-12-19
+date: 2026-10-09
 submission_id: 20261219_131807_Team_Update_-_Sister_Parish_First_Meeting
-published_at: 2026-12-19T14:21:49.382957
+published_at: 2026-12-20T06:20:52.844476
 ---
 
 English:
