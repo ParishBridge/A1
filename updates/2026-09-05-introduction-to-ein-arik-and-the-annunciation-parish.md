@@ -1,54 +1,56 @@
 ---
 title: "Introduction to Ein Arik and the Annunciation Parish"
 date: 2026-09-05
-submission_id: 20261014_130010_Introduction_to_Ein_Arik_and_the_Annunciation_Parish
-published_at: 2026-12-19T14:37:55.048085
+submission_id: 20261219_143801_Introduction_to_Ein_Arik_and_the_Annunciation_Parish
+published_at: 2026-12-19T20:20:51.288225
 ---
 
 English:
-**Parish Overview: Ein Arik and the Annunciation Parish**
+**Parish Update: The Living Heritage of Ein Arik and the Annunciation Parish**
 
-**Community and Heritage**
-Located west of Ramallah, the ancient Palestinian village of Ein Arik remains a significant site of Christian-Muslim coexistence. While the village is majority Muslim, the Christian presence is a vital component of its historical and cultural identity. The community is composed of approximately 200 Latin Catholic faithful (representing about 45 families) and 300 Greek Orthodox faithful. The village is home to two primary churches: the Greek Orthodox Church and the Latin Catholic Church of the Annunciation, which belongs to the Latin Patriarchate of Jerusalem.
+**Community Overview and Spiritual Identity**
+Ein Arik, an ancient village located west of Ramallah, continues to serve as a vital center of Christian-Muslim coexistence. Known for its agricultural character and natural springs, the village maintains a significant Christian identity through its Latin Catholic and Greek Orthodox communities. The Latin Catholic parish, part of the Latin Patriarchate of Jerusalem, serves approximately 200 faithful across 45 families, alongside a Greek Orthodox community of about 300.
 
-**Clergy and Monastic Presence**
-The parish enjoys a unique spiritual atmosphere shaped by the intersection of diocesan and monastic life. Since 1988, the "Little Family of the Annunciation"—an Italian monastic community—has been a cornerstone of the convent, dedicated to prayer and service. Since 2020, the parish has been further strengthened by the return of a resident diocesan priest, whose presence allows for a seamless integration of monastic prayer and active pastoral care for the local community.
+The spiritual life of the parish is anchored by the Latin Catholic Church of the Annunciation. While the parish experienced periods of visiting clergy in recent decades, the year 2020 marked a significant milestone with the return of a resident diocesan priest. This presence is enriched by the Little Family of the Annunciation, an Italian monastic community that has been part of the village since 1988. Their presence, characterized by the daily recitation of the Divine Office in Arabic, creates a unique atmosphere that blends monastic prayer with active parish life.
 
-**Education and Interreligious Encounter**
-The Latin Patriarchate School, established in 1885, continues to be a central pillar of village life. The school has expanded significantly over the decades, including the addition of a kindergarten in 1982 and a modern independent building in 1990. Currently serving approximately 300 students from kindergarten through sixth grade, the school serves as a daily space for encounter and coexistence, as the student body includes roughly 50 Christian students alongside a majority Muslim population.
+**Educational Mission and Interreligious Encounter**
+The Latin Patriarchate School remains a cornerstone of the Ein Arik community. Established in 1885, the school has evolved from a single room in the convent to a modern, independent facility built in 1990. Currently, the school serves approximately 300 students from kindergarten through sixth grade. It serves as a daily site of interfaith encounter and education, as the student body is composed primarily of Muslim students, alongside approximately 50 Christian students.
 
-**Liturgical Life and Parish Ministries**
-The spiritual life of the parish is anchored by Sunday Mass, the sacraments, and robust catechetical programs for children, youth, and adults. Key liturgical highlights include:
-* **Eucharistic Adoration:** Held monthly on the evening of the first Thursday.
-* **Active Ministries:** The parish supports a variety of groups, including the Legion of Mary, altar servers, and various young family initiatives.
-* **Youth Engagement:** The parish maintains active youth groups, including approximately 50 children under age 12 and 30 to 40 young adults between the ages of 12 and 30. These groups are essential to preserving the Christian presence and strengthening family bonds.
+**Parish Life and Youth Ministry**
+The parish maintains a vibrant liturgical and social calendar, centered on Sunday Mass, the sacraments, and comprehensive catechesis for children, youth, and adults. A notable highlight of the liturgical life is the monthly Eucharistic adoration, held on the evening of the first Thursday.
 
-**Regional Youth Ministry and Expansion**
-Ein Arik has recently emerged as a vital center for the wider diocese. For the past three years, the national youth chaplaincy, *Jesus Homeland*, has established its headquarters on parish property. Supported by the Knights of Malta and various international dioceses, this initiative has developed significant infrastructure, including wooden houses and outdoor spaces, to host summer camps, youth encounters, and formation activities.
+Our community is supported by a diverse array of active groups, including:
+*   **Youth and Children’s Groups:** Engaging approximately 50 children under the age of 12 and 30 to 40 young adults (ages 12–30).
+*   **Lay Organizations:** Including the Legion of Mary, altar servers, and various young family initiatives.
+*   **Parish Leadership:** A dedicated Parish Council that supports ongoing pastoral care and charitable initiatives.
 
-**Mission and Partnership**
-The mission of the Annunciation Parish remains focused on fostering a community of prayer, friendship, and mutual support. Through its rich history of education, monastic witness, and active youth ministry, the parish continues to build lasting relationships both within the village and with the global Church.
+**Regional Expansion: Jesus Homeland Headquarters**
+Ein Arik is increasingly becoming a regional hub for youth formation within the Latin Patriarchate. For the past three years, the national youth chaplaincy, *Jesus Homeland*, has established its headquarters on parish property. Supported by the Knights of Malta and international diocesan partners, this initiative has expanded the parish grounds to include new wooden houses and outdoor spaces designed for summer camps, youth encounters, and spiritual formation.
+
+**Looking Forward**
+While Ein Arik is a small village, it carries a profound history of ancient roots and modern resilience. Through our ongoing activities and expanding ministries, we remain committed to building a lasting relationship of prayer, friendship, and mutual support with our partner parishes worldwide.
 
 العربية:
-**تحديث الكنيسة: كنيسة عين أريك والكنيسة المعلنة**
+**تحديث الكنيسة : تراث عين اريق و كنسية البشارة**
 
-**المجتمع والتاريخ**
-تقع عين أريك، القرية الفلسطينية القديمة، غرب رام الله وهي موقع مهم للتعايش بين المسيحيين والمسلمين. رغم أن غالبية سكان القرية مسلمون، فإن وجود المسيحيين هو جزء حيوي من هويتها التاريخية والثقافية. يتألف المجتمع من حوالي 200 مسيحي كاثوليكي لاتيني (من حوالي 45 عائلة) و300 مسيحي أرثوذكسي يوناني. تضم القرية كنيستين رئيسيتين: كنيسة الأرثوذكس اليونانيين وكنيسة عين أريك المعلنة الكاثوليكية اللاتينية التابعة لبطريركية القدس اللاتينية.
+**ملخص للمجتمع والهوية الروحانية**
+القرية القديمة بعين عريك، اللي بتقع غرب رام الله (رام اللاتين)، لساتها مركز مهم للتعايش المسيحي والمسلم. معروفة بطابعها الزراعي والعيون المائية الطبيعه ، وكمان عندها طلوع مسيحية كبيرة بخدم حوالي متمنيه وميتة شخص، ومعهم كمان جماعة ارثوذكس يونانيين عدتهم تقريبا تلاتمية. الكنيسة اللاتينة اللي بتتبع البطريرك الرومي المقدس (القدس) عندها قديمة فيها مئتين مؤمنت من حوالي خمسه واربعون أسرة، جنب كمان الجماعة الأرثوذكسية الي بصلوا عند الاقباط.
 
-**الرهبان والقساوسة**
-تعيش الكنيسة في جو روحي فريد يشكله التقاء الحياة الأسقفية والرهبانية. منذ عام 1988، تشكلت عائلة صغيرة المعلنة، وهي جماعة رهبانية إيطالية، ركناً أساسياً في الدير، مكرسة للصلاة والخدمة. منذ عام 2020، تم تعزيز الكنيسة بعودة كاهن أسقفي ساكن، وجوده يسمح باندماج سلس بين الصلاة الرهبانية والرعاية الرعوية النشطة للمجتمع المحلي.
+الحياة الروحية للقرش مربوطة بالكنيسة الكاثوليك اللاتين. مع إنها عانتت من زيارات كهنة قديمة بس سنة ألف وعشرين كانت نقطة تحولات كبيرة لما رجع شماس دائم، واللي زاد انتشار العيلة الصغيرة للبشارة اللي هي جمعية دير إيطالية صارت موجودة بالقرش. وجودهم خلى الجو مميز بين الصلوات الرهبانية والعمران الحياتي الناشط للمطرانيات .
 
-**التعليم واللقاءات الدينية**
-تستمر مدرسة بطريركية اللاتين، التي تأسست عام 1885، في كونها عموداً أساسياً في حياة القرية. توسع المدرسة بشكل كبير على مر العقود، بما في ذلك إضافة روضة في عام 1982 وبناء مستقل حديث في عام 1990. تخدم المدرسة حالياً حوالي 300 طالب من الروضة حتى الصف السادس، وهي مكان يومي للقاء والتعايش، حيث يضم طلابها حوالي 50 طالباً مسيحياً إلى جانب غالبية مسلمة.
+**مهمة تعليمية و لقاء ديني بين الأديان**
+البطريركية اللاتيني بعدها راس حجر في عريكة. انبنت سنة ألف وثمنمية خمسة وتسعطعش، وكانت مدرسة صغيرة بالدير لحد ما صارت دار تعليم مستقله فيها ثلاثمائة طلاب من الالويسية للسادسه . هي المكان اللي بجمع المسلمين والمسيحيين كل يوم.
 
-**الحياة الليتورجية وال ministries الرعوية**
-تستند الحياة الروحية للكنيسة إلى القداس الأسبوعي والطقوس والبرامج التعليمية القوية للأطفال والشباب والكبار. من أهم الأحداث الليتورجية:
-* **adoration الإكليروسية:** تُعقد شهرياً في مساء الخميس الأول.
-* **ال ministries النشطة:** تدعم الكنيسة مجموعة متنوعة من المجموعات، بما في ذلك جيش مريم، خدام المذبح، ومبادرات عائلية شابة مختلفة.
-* **مشاركة الشباب:** تضم الكنيسة مجموعات شبابية نشطة تضم حوالي 50 طفلاً دون سن 12 عاماً وحوالي 30 إلى 40 شاباً وشابة بين سن 12 و30 عاماً. هذه المجموعات ضرورية لحفظ وجود المسيحيين وتعزيز الروابط العائلية.
+**الحياة الروحية ووزارة الشباب**
+الكنيسة عندها برنامج ديني واجتماعات اجتماعية مزبوط، بتركّزو عقدة الأحد والصلوات الخاصة بالشباب والأطفال. أهم إشي هو صلاوة الadoration الشهرية يوم الخميس الأول المسا .
 
-** ministries الشبابية الإقليمية والتوسع**
-باتت عين أريك مؤخراً مركزاً حيوياً للديocese الأوسع. خلال الثلاث سنوات الماضية، أقامت رعية القديس يسوع، وهي رعية الشباب الوطنية، مقرها الرئيسي على أراضي الكنيسة. وتم دعم هذه المبادرة من قبل فرسان مالطا وديocese دولية مختلفة، مما أدى إلى تطوير بنية تحتية كبيرة تشمل بيوت خشبية ومساحات خارجية لاستضافة معسكرات صيفية ورحلات شبابية وبرامج تكوينية.
+المنطقة مدعومة من جمعيات نشطة، منها: .
+* شباب وصغار: بشارك حوالي خمسين طفل تحت سن اثنعش سنة، وتلاتة وأربعون لخمسينة شاب بين ثنعشر لتسعطعشن.
+* المنظمات: زي جمعية مريم، وخدام المذبح ،وكمان شغلات من الشباب.
+* مهمة المجلس الرعوية هي إنه يدعم الخدمة الروحية المستمرة والمبادرات التنمويه.
 
-**الرسالة والشراكة**
-تستمر رعية المعلنة في التركيز على بناء مجتمع للصلاة والصداقة والدعم المتبادل. من خلال تاريخها الغني في التعليم والشهادة الرهبانية وال ministries الشبابية النشطة، تواصل الكنيسة بناء علاقات دائمة داخل القرية وفي الكنيسة العالمية.
+**التوسع الإقليمي : مقر الوطن الفلسطيني الرئاسي**
+عين عريك صارت مركز إقامة شبابي بطريركي. من تلات سنين، رهبنة الشباب الوطني (يسوع وطننا) مقرها فيها . والكنيسة دعمت المبادرة هاي لتوسيع الارض للبيوت الخشبية والملاعب الصيفية.
+
+**نطلع لقدام**
+إذا إنت بتحب تعرف عن قرية عريقة صغيرة، فهاي القرى الصغيرة بتكون مميزة بتاريخ طويل وصمود كبير. وإحنا من خلال شغلتنا المستمرة ومنشان نوسع الوزارة راحا ضل عند هدف واحد وهو بناء علاقة صلاة وأخوة ومصافحة مع كل كنائس العالم .
